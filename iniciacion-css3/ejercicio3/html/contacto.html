@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi web completa</title>
+
+    <link rel="stylesheet" href="../css/styles.css">
+
+</head>
+<body>
+    <header>
+        <a href="index.html" class="marca">Pesca y Camping</a>
+        <nav id="menu" aria-label="Menú principal">
+        <a href="../html/index.html">Inicio</a>
+        <a href="../html/servicios.html">Nuestros servicios</a>
+        <a href="../html/nosotros.html">Quiénes somos</a>
+        <a href="contacto.html" target="_blank" rel="noopener" aria-current="page">Contacto</a>
+    </nav>
+    </header>
+
+    <main class="pagina estrecha">
+        <section id="contacto">
+                <h1>Contacto</h1>
+                <p>Envíanos un mensaje y nos pondremos en contacto contigo.</p>
+                <form>
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                    
+                    <label for="email">Correo electronico</label>
+                    <input type="email" id="email" name="email" required>
+                    
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="4"></textarea>
+
+                    <button type="submit" class="boton">Enviar</button>
+                </form>
+            </section>
+    </main>
+
+    <footer>
+        <div class="redes">
+            <button type="button" onclick="return false;" aria-label="Facebook"><img src="../media/img/facebook.png" alt="" width="40"></button>
+            <button type="button" onclick="return false;" aria-label="X"><img src="../media/img/x.png" alt="" width="40"></button>
+            <button type="button" onclick="return false;" aria-label="Instagram"><img src="../media/img/instagram.webp" alt="" width="40"></button>
+            <button type="button" onclick="return false;" aria-label="Youtube"><img src="../media/img/youtube.png" alt="" width="40"></button>
+        </div>
+        <p>&copy; 2026 Pesca y Camping</p>
+    </footer>
+</body>
+</html>
