@@ -1,0 +1,130 @@
+/* Río Salvaje · estilos propios sobre Bootstrap 5 */
+:root{
+  --rs-bosque:#2F4F3A; --rs-profundo:#1F3A2B; --rs-rio:#3A7CA5; --rs-arena:#F4EBD9; --rs-papel:#FBF7EE;
+  --rs-fuego:#E07A2F; --rs-fuego-texto:#A94E0F; --rs-fuego-claro:#F5B06E; --rs-tinta:#22332A; --rs-texto:#46554B;
+  --rs-linea:#DDD0B5; --rs-menta:#D7E3D5;
+  --bs-body-font-family:'Open Sans',Arial,sans-serif;
+  --bs-body-bg:var(--rs-arena); --bs-body-color:var(--rs-tinta);
+  --bs-link-color:var(--rs-bosque); --bs-link-hover-color:var(--rs-fuego-texto);
+}
+body{background:var(--rs-arena);font-size:1.0625rem}
+h1,h2,h3,.titulo{font-family:'Oswald','Arial Narrow',Arial,sans-serif;text-transform:uppercase;font-weight:700;letter-spacing:.01em}
+.text-fuego{color:var(--rs-fuego-texto)!important}
+.eyebrow{font-size:.9rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--rs-fuego-texto)}
+
+/* Botones */
+.btn-fuego{--bs-btn-bg:var(--rs-fuego);--bs-btn-border-color:var(--rs-fuego);--bs-btn-color:var(--rs-tinta);
+  --bs-btn-hover-bg:var(--rs-fuego-claro);--bs-btn-hover-border-color:var(--rs-fuego-claro);--bs-btn-hover-color:var(--rs-tinta);
+  --bs-btn-active-bg:var(--rs-fuego-claro);--bs-btn-active-border-color:var(--rs-fuego-claro);--bs-btn-active-color:var(--rs-tinta);
+  font-weight:700;border-radius:2rem;padding:.7rem 2rem}
+.btn-bosque{--bs-btn-bg:var(--rs-bosque);--bs-btn-border-color:var(--rs-bosque);--bs-btn-color:var(--rs-arena);
+  --bs-btn-hover-bg:var(--rs-profundo);--bs-btn-hover-border-color:var(--rs-profundo);--bs-btn-hover-color:var(--rs-arena);font-weight:700;border-radius:.6rem}
+.btn-borde{--bs-btn-color:var(--rs-bosque);--bs-btn-border-color:var(--rs-bosque);--bs-btn-hover-bg:var(--rs-bosque);--bs-btn-hover-color:var(--rs-arena);
+  --bs-btn-active-bg:var(--rs-bosque);--bs-btn-active-color:var(--rs-arena);font-weight:700;border-radius:.6rem}
+.btn-icono{width:48px;height:48px;padding:0;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:1.3rem;flex:none}
+.btn-menu{width:48px;height:48px;border:2px solid var(--rs-arena);border-radius:.6rem;color:var(--rs-arena);font-size:1.6rem;background:transparent;display:inline-flex;align-items:center;justify-content:center;flex:none}
+.btn-menu:hover,.btn-menu:focus-visible{background:var(--rs-arena);color:var(--rs-bosque)}
+
+/* Cabecera */
+.cabecera{background:var(--rs-bosque);position: relative;}
+.marca{display:flex;align-items:center;gap:.75rem;text-decoration:none;flex:none}
+.marca .nombre{display:block;font-family:'Oswald',Arial,sans-serif;font-size:1.6rem;font-weight:700;color:var(--rs-arena);text-transform:uppercase;letter-spacing:.04em;line-height:1.05}
+.marca .lema{display:block;font-size:.85rem;color:var(--rs-menta)}
+.buscador{border:0;border-radius:2rem;background:var(--rs-arena);height:48px;padding:0 1.5rem;color:var(--rs-tinta)}
+.buscador:focus{background:#fff;box-shadow:0 0 0 .25rem rgba(224,122,47,.45)}
+.titulo-pagina{margin:0;height:48px;border-radius:2rem;background:var(--rs-arena);display:flex;align-items:center;justify-content:center;
+  font-family:'Oswald',Arial,sans-serif;font-size:1.5rem;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--rs-bosque)}
+.btn-usuario{background:var(--rs-arena);color:var(--rs-bosque);border:0}
+.btn-carrito{background:var(--rs-fuego);color:var(--rs-tinta);border:0}
+.btn-usuario:hover{background:#fff}.btn-carrito:hover{background:var(--rs-fuego-claro)}
+
+/* Menú lateral (offcanvas) */
+.offcanvas.menu-lateral{background:var(--rs-arena);--bs-offcanvas-width:300px}
+.menu-lateral .nav-link{display:flex;align-items:center;justify-content:space-between;background:var(--rs-papel);border:2px solid var(--rs-linea);border-radius:.8rem;
+  padding:.8rem 1.1rem;color:var(--rs-tinta);font-family:'Oswald',Arial,sans-serif;font-size:1.35rem;font-weight:600;text-transform:uppercase}
+.menu-lateral .nav-link:hover{border-color:var(--rs-bosque)}
+.menu-lateral .nav-link.activo,.menu-lateral .nav-link[aria-expanded="true"]{background:var(--rs-bosque);border-color:var(--rs-bosque);color:var(--rs-arena)}
+.menu-lateral .sub-link{display:block;margin-left:2rem;padding:.65rem 1rem;border-radius:.8rem;background:#E7DCC3;color:var(--rs-tinta);font-weight:700;text-decoration:none}
+.menu-lateral .sub-link:hover{background:var(--rs-menta)}
+
+/* Portada */
+.portada{position:relative;overflow:hidden;background:var(--rs-bosque);color:var(--rs-arena);text-align:center;padding:4rem 0 11rem}
+.portada h1{font-size:calc(2rem + 2.5vw);line-height:1.05;color:var(--rs-arena)}
+.portada p.lead{color:var(--rs-menta)}
+.portada .paisaje{position:absolute;left:0;bottom:0;width:100%;height:210px}
+.portada .contenido{position:relative}
+@media (max-width:575.98px){.portada{padding:3rem 0 8rem}.portada .paisaje{height:140px}}
+
+/* Tarjetas de inicio */
+.tarjeta-visual{position:relative;border:0;border-radius:1.25rem;overflow:hidden;height:340px}
+.tarjeta-visual svg{position:absolute;inset:0;width:100%;height:100%}
+.tarjeta-visual .pie{position:absolute;left:0;right:0;bottom:0;background:var(--rs-bosque);color:var(--rs-arena);padding:1rem 1.5rem}
+.tarjeta-visual h2{font-size:1.8rem;font-weight:600;margin:0;color:var(--rs-arena)}
+.tarjeta-visual p{margin:.2rem 0 0;color:var(--rs-menta);font-size:1rem}
+.tarjeta-visual a.ir{color:var(--rs-fuego-claro);font-weight:700;text-decoration:none;white-space:nowrap}
+.tarjeta-visual a.ir:hover{color:#fff}
+
+/* Noticias */
+.bloque{background:var(--rs-papel);border:2px solid var(--rs-linea);border-radius:1.25rem}
+.bloque h2.seccion{font-size:2.2rem;font-weight:600;color:var(--rs-bosque)}
+.noticia .imagen{height:150px;border-radius:.9rem;display:flex;align-items:center;justify-content:center;color:var(--rs-bosque);font-size:4.5rem}
+.noticia h3{font-family:'Open Sans',Arial,sans-serif;text-transform:none;font-size:1.3rem;line-height:1.3;font-weight:700;letter-spacing:0}
+
+/* Productos */
+.filtro{background:var(--rs-papel);border:2px solid var(--rs-linea);border-radius:1.25rem;padding:1.5rem}
+.filtro h2{font-size:1.9rem;font-weight:600;color:var(--rs-bosque)}
+.filtro legend{float:none;width:auto;font-family:'Open Sans',Arial,sans-serif;font-size:.9rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--rs-fuego-texto);margin-bottom:.4rem}
+.filtro .form-check-input:checked{background-color:var(--rs-bosque);border-color:var(--rs-bosque)}
+.filtro .form-check-input:focus,.form-control:focus,.form-select:focus{border-color:var(--rs-bosque);box-shadow:0 0 0 .25rem rgba(47,79,58,.25)}
+.filtro .form-select{background-color:var(--rs-arena);border:2px solid var(--rs-linea)}
+.producto{background:var(--rs-papel);border:2px solid var(--rs-linea);border-radius:1rem;overflow:hidden;height:100%}
+.producto .imagen{position:relative;height:200px;display:flex;align-items:center;justify-content:center;color:var(--rs-bosque);font-size:4.5rem}
+.producto .btn-anadir{position:absolute;right:.9rem;bottom:.9rem;background:var(--rs-fuego);color:var(--rs-tinta);border:0}
+.producto .btn-anadir:hover{background:var(--rs-fuego-claro)}
+.producto h3{font-family:'Open Sans',Arial,sans-serif;text-transform:none;letter-spacing:0;font-size:1.1rem;font-weight:700;line-height:1.3;margin:0}
+.producto .precio{font-size:1.25rem;font-weight:700;color:var(--rs-fuego-texto);margin:0}
+@media (max-width:575.98px){.producto .imagen{height:130px;font-size:3.2rem}.producto h3{font-size:1rem}.producto .btn-anadir{width:42px;height:42px;font-size:1.1rem}}
+.pagination{--bs-pagination-color:var(--rs-bosque);--bs-pagination-bg:transparent;--bs-pagination-border-color:var(--rs-bosque);
+  --bs-pagination-hover-bg:var(--rs-menta);--bs-pagination-hover-color:var(--rs-bosque);--bs-pagination-hover-border-color:var(--rs-bosque);
+  --bs-pagination-active-bg:var(--rs-bosque);--bs-pagination-active-border-color:var(--rs-bosque);--bs-pagination-active-color:var(--rs-arena);
+  --bs-pagination-focus-color:var(--rs-bosque);--bs-pagination-focus-bg:var(--rs-menta);gap:.6rem}
+.pagination .page-link{border-width:2px;border-radius:.6rem!important;font-weight:700;min-width:44px;text-align:center}
+
+/* Contacto */
+.formulario{background:var(--rs-papel);border:2px solid var(--rs-linea);border-radius:1.25rem;padding:2rem}
+.formulario .form-label{font-weight:700}
+.formulario .form-control,.formulario .form-select{border:2px solid #A9A08C;border-radius:.6rem;min-height:48px}
+.campo-reserva .form-control,.campo-reserva .form-select{border:2px dashed var(--rs-fuego-texto);background-color:#FBF1E4}
+.nota-reserva{font-size:.9rem;color:var(--rs-fuego-texto)}
+
+/* Pie */
+.pie-pagina{background:var(--rs-profundo);color:var(--rs-arena)}
+.pie-pagina p,.pie-pagina li{color:var(--rs-menta);margin-bottom:.3rem}
+.pie-pagina h2{font-family:'Open Sans',Arial,sans-serif;font-size:.9rem;letter-spacing:.1em;color:var(--rs-fuego-claro);margin-bottom:.5rem}
+.pie-pagina .logo{font-family:'Oswald',Arial,sans-serif;font-size:1.9rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--rs-arena)}
+.pie-pagina a{color:var(--rs-menta)}
+.pie-pagina a:hover{color:#fff}
+
+a:focus-visible,button:focus-visible{outline:3px solid var(--rs-fuego);outline-offset:2px}
+
+/* Cabecera compacta en móvil para que quepan menú, logo, usuario y carrito en una fila */
+@media (max-width:575.98px){
+  .marca .nombre{font-size:1.2rem}
+  .marca svg{width:36px;height:36px}
+  .btn-icono.btn-usuario,.btn-icono.btn-carrito{width:44px;height:44px}
+}
+
+/* Casillas y campos más visibles */
+.filtro .form-check-input{border:2px solid var(--rs-bosque);background-color:#fff}
+
+/* El desplegable de Servicios es un <button>: mismo aspecto que los enlaces del menú */
+.menu-lateral button.nav-link{text-align:left;cursor:pointer}
+
+/* Menú desplegable hecho solo con HTML (details / summary) */
+.menu-desplegable{flex:none}
+.menu-desplegable>summary,.submenu>summary{list-style:none;cursor:pointer}
+.menu-desplegable>summary::-webkit-details-marker,.submenu>summary::-webkit-details-marker{display:none}
+.menu-desplegable .panel-menu{position:absolute;left:0;top:100%;z-index:1030;width:300px;max-width:100%;background:var(--rs-arena);
+  padding:1rem;border-radius:0 0 1rem 0;box-shadow:0 .75rem 1.5rem rgba(0,0,0,.3)}
+.submenu[open]>summary{background:var(--rs-bosque);border-color:var(--rs-bosque);color:var(--rs-arena)}
+.submenu[open]>summary .bi{transform:rotate(180deg)}

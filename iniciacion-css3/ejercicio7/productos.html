@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Productos · Río Salvaje</title>
+  <meta name="description" content="Catálogo de artículos de pesca y camping.">
+  <!-- Bootstrap 5 y Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" integrity="sha384-XGjxtQfXaH2tnPFa9x+ruJTuLE3Aa6LhHSWRr1XeTyhezb4abCG4ccI5AkVDxqC+" crossorigin="anonymous">
+  <!-- Tipografías del mockup -->
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Estilos propios -->
+  <link href="css/estilos.css" rel="stylesheet">
+</head>
+<body>
+  <header class="cabecera py-3">
+    <div class="container-xxl">
+      <div class="row">
+        <div class="col-12 d-flex flex-wrap align-items-center gap-2 gap-md-3">
+      <!-- Menú desplegable (solo HTML: etiqueta details/summary) -->
+      <details class="menu-desplegable">
+        <summary class="btn-menu" aria-label="Abrir o cerrar el menú"><i class="bi bi-list"></i></summary>
+        <nav class="panel-menu menu-lateral" aria-label="Menú principal">
+          <ul class="nav flex-column gap-2">
+            <li><a class="nav-link" href="index.html">Inicio</a></li>
+            <li>
+              <details class="submenu">
+                <summary class="nav-link">Servicios <i class="bi bi-chevron-down"></i></summary>
+                <div class="d-grid gap-2 mt-2">
+                  <a class="sub-link" href="contacto.html">Guías</a>
+                  <a class="sub-link" href="contacto.html">Salidas</a>
+                </div>
+              </details>
+            </li>
+            <li><a class="nav-link activo" href="productos.html" aria-current="page">Productos</a></li>
+            <li><a class="nav-link" href="index.html#novedades">Novedades</a></li>
+            <li><a class="nav-link" href="contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
+      </details>
+
+        <a class="marca" href="index.html" aria-label="Río Salvaje, ir a Inicio">
+          <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="#E07A2F"/><path d="M12 24 L22 9 L32 24Z" fill="#2F4F3A"/><path d="M6 32 Q14 25 22 32 T38 32" stroke="#2F4F3A" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+          <span><span class="nombre">Río Salvaje</span><span class="lema d-none d-sm-block">Pesca &amp; Camping</span></span>
+        </a>
+        <!-- Buscador: visible desde el breakpoint md -->
+        <form class="d-none d-md-flex flex-grow-1" role="search" aria-label="Buscar productos">
+          <input class="form-control buscador" type="search" placeholder="Buscar productos" aria-label="Buscador">
+        </form>
+        <div class="d-flex gap-2 ms-auto ms-md-0">
+          <button class="btn btn-icono btn-usuario" type="button" aria-label="Usuario o login"><i class="bi bi-person"></i></button>
+          <button class="btn btn-icono btn-carrito" type="button" aria-label="Carrito"><i class="bi bi-cart3"></i></button>
+        </div>
+        <!-- Buscador en móvil: ocupa una fila completa (visible solo por debajo de md) -->
+        <form class="d-md-none w-100 order-last" role="search" aria-label="Buscar productos">
+          <input class="form-control buscador" type="search" placeholder="Buscar productos" aria-label="Buscador">
+        </form>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container-xxl mt-4">
+    <div class="row g-4">
+      <!-- Filtro: columna lateral desde lg; en pantallas menores se coloca encima y sus bloques pasan a 3 columnas desde sm -->
+      <div class="col-12 col-lg-3">
+        <aside id="filtro" aria-label="Filtro de búsqueda">
+          <form class="filtro">
+            <h2 class="mb-3">Filtro</h2>
+            <div class="row g-4">
+            <fieldset class="col-12 col-sm-4 col-lg-12">
+              <legend>Categoría</legend>
+            <div class="form-check"><input class="form-check-input" type="checkbox" id="catPesca"><label class="form-check-label" for="catPesca">Pesca</label></div>
+            <div class="form-check"><input class="form-check-input" type="checkbox" id="catCamping"><label class="form-check-label" for="catCamping">Camping</label></div>
+            <div class="form-check"><input class="form-check-input" type="checkbox" id="catRopa"><label class="form-check-label" for="catRopa">Ropa y calzado</label></div>
+            <div class="form-check"><input class="form-check-input" type="checkbox" id="catAccesorios"><label class="form-check-label" for="catAccesorios">Accesorios</label></div>
+            </fieldset>
+            <fieldset class="col-12 col-sm-4 col-lg-12">
+              <legend>Precio</legend>
+            <div class="form-check"><input class="form-check-input" type="radio" name="precio" id="precio1"><label class="form-check-label" for="precio1">Hasta 50 €</label></div>
+            <div class="form-check"><input class="form-check-input" type="radio" name="precio" id="precio2"><label class="form-check-label" for="precio2">50–100 €</label></div>
+            <div class="form-check"><input class="form-check-input" type="radio" name="precio" id="precio3"><label class="form-check-label" for="precio3">Más de 100 €</label></div>
+            </fieldset>
+            <div class="col-12 col-sm-4 col-lg-12">
+              <label class="eyebrow mb-1" for="orden">Ordenar</label>
+              <select class="form-select" id="orden">
+                <option>Más vendidos</option>
+                <option>Precio: de menor a mayor</option>
+                <option>Precio: de mayor a menor</option>
+              </select>
+            </div>
+            </div>
+          </form>
+        </aside>
+      </div>
+
+      <!-- Productos: 2 columnas en móvil, 2 en sm, 3 desde lg -->
+      <section class="col-12 col-lg-9">
+        <h1 class="display-6 fw-bold mb-3">Productos</h1>
+        <div class="row row-cols-2 row-cols-lg-3 g-3 g-lg-4">
+          <div class="col">
+            <article class="producto">
+              <div class="imagen" style="background:#DCE9EE"><i class="bi bi-tsunami" aria-hidden="true"></i>
+                <button class="btn btn-icono btn-anadir" type="button" aria-label="Añadir al carrito"><i class="bi bi-plus-lg"></i></button>
+              </div>
+              <div class="p-3">
+                <h3>Caña telescópica de carbono 2,40&nbsp;m</h3>
+                <p class="precio mt-1">49,90 €</p>
+              </div>
+            </article>
+          </div>
+          <div class="col">
+            <article class="producto">
+              <div class="imagen" style="background:#DCE9EE"><i class="bi bi-tsunami" aria-hidden="true"></i>
+                <button class="btn btn-icono btn-anadir" type="button" aria-label="Añadir al carrito"><i class="bi bi-plus-lg"></i></button>
+              </div>
+              <div class="p-3">
+                <h3>Carrete spinning 4000</h3>
+                <p class="precio mt-1">39,90 €</p>
+              </div>
+            </article>
+          </div>
+          <div class="col">
+            <article class="producto">
+              <div class="imagen" style="background:#DCE9EE"><i class="bi bi-tsunami" aria-hidden="true"></i>
+                <button class="btn btn-icono btn-anadir" type="button" aria-label="Añadir al carrito"><i class="bi bi-plus-lg"></i></button>
+              </div>
+              <div class="p-3">
+                <h3>Set de señuelos, 25 piezas</h3>
+                <p class="precio mt-1">19,90 €</p>
+              </div>
+            </article>
+          </div>
+          <div class="col">
+            <article class="producto">
+              <div class="imagen" style="background:#F4D9BC"><i class="bi bi-triangle" aria-hidden="true"></i>
+                <button class="btn btn-icono btn-anadir" type="button" aria-label="Añadir al carrito"><i class="bi bi-plus-lg"></i></button>
+              </div>
+              <div class="p-3">
+                <h3>Tienda de campaña para 3 personas</h3>
+                <p class="precio mt-1">129,00 €</p>
+              </div>
+            </article>
+          </div>
+          <div class="col">
+            <article class="producto">
+              <div class="imagen" style="background:#F4D9BC"><i class="bi bi-triangle" aria-hidden="true"></i>
+                <button class="btn btn-icono btn-anadir" type="button" aria-label="Añadir al carrito"><i class="bi bi-plus-lg"></i></button>
+              </div>
+              <div class="p-3">
+                <h3>Saco de dormir para&nbsp;-5&nbsp;°C</h3>
+                <p class="precio mt-1">59,90 €</p>
+              </div>
+            </article>
+          </div>
+          <div class="col">
+            <article class="producto">
+              <div class="imagen" style="background:#D7E3D5"><i class="bi bi-backpack" aria-hidden="true"></i>
+                <button class="btn btn-icono btn-anadir" type="button" aria-label="Añadir al carrito"><i class="bi bi-plus-lg"></i></button>
+              </div>
+              <div class="p-3">
+                <h3>Mochila de senderismo 40&nbsp;L</h3>
+                <p class="precio mt-1">69,90 €</p>
+              </div>
+            </article>
+          </div>
+          <div class="col">
+            <article class="producto">
+              <div class="imagen" style="background:#D7E3D5"><i class="bi bi-backpack" aria-hidden="true"></i>
+                <button class="btn btn-icono btn-anadir" type="button" aria-label="Añadir al carrito"><i class="bi bi-plus-lg"></i></button>
+              </div>
+              <div class="p-3">
+                <h3>Vadeadores de pesca impermeables</h3>
+                <p class="precio mt-1">89,90 €</p>
+              </div>
+            </article>
+          </div>
+          <div class="col">
+            <article class="producto">
+              <div class="imagen" style="background:#F4D9BC"><i class="bi bi-fire" aria-hidden="true"></i>
+                <button class="btn btn-icono btn-anadir" type="button" aria-label="Añadir al carrito"><i class="bi bi-plus-lg"></i></button>
+              </div>
+              <div class="p-3">
+                <h3>Hornillo de camping portátil</h3>
+                <p class="precio mt-1">24,90 €</p>
+              </div>
+            </article>
+          </div>
+          <div class="col">
+            <article class="producto">
+              <div class="imagen" style="background:#D7E3D5"><i class="bi bi-backpack" aria-hidden="true"></i>
+                <button class="btn btn-icono btn-anadir" type="button" aria-label="Añadir al carrito"><i class="bi bi-plus-lg"></i></button>
+              </div>
+              <div class="p-3">
+                <h3>Silla plegable de camping</h3>
+                <p class="precio mt-1">29,90 €</p>
+              </div>
+            </article>
+          </div>
+        </div>
+        <nav class="mt-5" aria-label="Páginas de productos">
+          <ul class="pagination justify-content-center">
+            <li class="page-item active" aria-current="page"><a class="page-link" href="#">1</a></li>
+            <li class="page-item"><a class="page-link" href="#">2</a></li>
+            <li class="page-item"><a class="page-link" href="#">3</a></li>
+            <li class="page-item"><a class="page-link" href="#">4</a></li>
+          </ul>
+        </nav>
+      </section>
+    </div>
+  </main>
+
+  <footer class="pie-pagina mt-5 pt-5 pb-4">
+    <div class="container-xxl">
+      <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-4">
+          <p class="logo mb-1">Río Salvaje</p>
+          <p>Tu tienda de pesca y camping, con guías y salidas para vivir la naturaleza.</p>
+        </div>
+        <div class="col-6 col-lg-4">
+          <h2 class="text-uppercase">Contacto</h2>
+          <p>[correo] · [teléfono]<br>[dirección]</p>
+        </div>
+        <div class="col-6 col-lg-4">
+          <h2 class="text-uppercase">Horario</h2>
+          <p>[días y horas de atención]<br>Síguenos en redes sociales</p>
+        </div>
+      </div>
+      <p class="small mt-4 mb-0">© 2026 Río Salvaje · Aviso legal · Privacidad</p>
+    </div>
+  </footer>
+
+</body>
+</html>

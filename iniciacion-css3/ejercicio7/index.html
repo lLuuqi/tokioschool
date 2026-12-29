@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Río Salvaje · Pesca & Camping</title>
+  <meta name="description" content="Tienda de pesca y camping con guías, salidas de campamento y alquiler de equipo.">
+  <!-- Bootstrap 5 y Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" integrity="sha384-XGjxtQfXaH2tnPFa9x+ruJTuLE3Aa6LhHSWRr1XeTyhezb4abCG4ccI5AkVDxqC+" crossorigin="anonymous">
+  <!-- Tipografías del mockup -->
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Estilos propios -->
+  <link href="css/estilos.css" rel="stylesheet">
+</head>
+<body>
+  <header class="cabecera py-3">
+    <div class="container-xxl">
+      <div class="row">
+        <div class="col-12 d-flex flex-wrap align-items-center gap-2 gap-md-3">
+      <!-- Menú desplegable (solo HTML: etiqueta details/summary) -->
+      <details class="menu-desplegable">
+        <summary class="btn-menu" aria-label="Abrir o cerrar el menú"><i class="bi bi-list"></i></summary>
+        <nav class="panel-menu menu-lateral" aria-label="Menú principal">
+          <ul class="nav flex-column gap-2">
+            <li><a class="nav-link activo" href="index.html" aria-current="page">Inicio</a></li>
+            <li>
+              <details class="submenu">
+                <summary class="nav-link">Servicios <i class="bi bi-chevron-down"></i></summary>
+                <div class="d-grid gap-2 mt-2">
+                  <a class="sub-link" href="contacto.html">Guías</a>
+                  <a class="sub-link" href="contacto.html">Salidas</a>
+                </div>
+              </details>
+            </li>
+            <li><a class="nav-link" href="productos.html">Productos</a></li>
+            <li><a class="nav-link" href="index.html#novedades">Novedades</a></li>
+            <li><a class="nav-link" href="contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
+      </details>
+
+        <a class="marca" href="index.html" aria-label="Río Salvaje, ir a Inicio">
+          <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="#E07A2F"/><path d="M12 24 L22 9 L32 24Z" fill="#2F4F3A"/><path d="M6 32 Q14 25 22 32 T38 32" stroke="#2F4F3A" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+          <span><span class="nombre">Río Salvaje</span><span class="lema d-none d-sm-block">Pesca &amp; Camping</span></span>
+        </a>
+        <!-- Buscador: visible desde el breakpoint md -->
+        <form class="d-none d-md-flex flex-grow-1" role="search" aria-label="Buscar productos">
+          <input class="form-control buscador" type="search" placeholder="Buscar productos" aria-label="Buscador">
+        </form>
+        <div class="d-flex gap-2 ms-auto ms-md-0">
+          <button class="btn btn-icono btn-usuario" type="button" aria-label="Usuario o login"><i class="bi bi-person"></i></button>
+          <button class="btn btn-icono btn-carrito" type="button" aria-label="Carrito"><i class="bi bi-cart3"></i></button>
+        </div>
+        <!-- Buscador en móvil: ocupa una fila completa (visible solo por debajo de md) -->
+        <form class="d-md-none w-100 order-last" role="search" aria-label="Buscar productos">
+          <input class="form-control buscador" type="search" placeholder="Buscar productos" aria-label="Buscador">
+        </form>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Portada -->
+    <section class="portada">
+      <svg class="paisaje" viewBox="0 0 1440 260" preserveAspectRatio="none" aria-hidden="true">
+<circle cx="1130" cy="110" r="44" fill="#E07A2F"/>
+<path d="M0 260V150L180 70L330 150L470 90L650 190L820 80L1010 170L1180 100L1440 190V260Z" fill="#3A5C46"/>
+<path d="M0 260V200L220 140L420 205L700 150L980 210L1200 160L1440 215V260Z" fill="#274132"/>
+<rect y="225" width="1440" height="35" fill="#3A7CA5"/>
+<path d="M120 240h140M520 245h200M900 238h160M1200 246h140" stroke="#F4EBD9" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+</svg>
+      <div class="container-xxl contenido">
+        <div class="row justify-content-center">
+          <div class="col-12 col-md-10 col-lg-8">
+            <h1>Tu próxima aventura empieza en la orilla</h1>
+            <p class="lead my-4">Equipo de pesca y camping, guías con experiencia y salidas organizadas para todos los niveles.</p>
+            <a class="btn btn-fuego btn-lg" href="productos.html">Ver productos</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container-xxl mt-4">
+      <!-- Productos y servicios: 1 columna en móvil, 2 desde md -->
+      <div class="row g-4">
+        <div class="col-12 col-md-6">
+          <article class="card tarjeta-visual" style="background:#DCE9EE">
+            <svg class="ilustracion" viewBox="0 0 560 340" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="470" cy="70" r="30" fill="#F4EBD9"/><path d="M0 220L110 110L210 220ZM160 220L300 90L440 220Z" fill="#8FB0C2"/><rect y="215" width="560" height="125" fill="#3A5C46"/><path d="M200 270L270 175L340 270Z" fill="#E07A2F"/><path d="M270 175L298 270H242Z" fill="#A94E0F"/><path d="M50 262L80 200L110 262ZM440 275L470 210L500 275Z" fill="#2F4F3A"/></svg>
+            <div class="pie d-flex justify-content-between align-items-center gap-3">
+              <div><h2>Productos</h2><p>Todo para pescar y acampar.</p></div>
+              <a class="ir" href="productos.html">Ver productos →</a>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-md-6">
+          <article class="card tarjeta-visual" style="background:#F4D9BC">
+            <svg class="ilustracion" viewBox="0 0 560 340" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="90" cy="70" r="34" fill="#E07A2F"/><path d="M0 170L120 100L260 170L400 90L560 175V340H0Z" fill="#3A5C46"/><rect y="180" width="560" height="160" fill="#3A7CA5"/><path d="M60 215h120M300 235h160M120 262h100M380 215h120" stroke="#F4EBD9" stroke-width="3" stroke-linecap="round" opacity=".7"/><path d="M430 40L330 160" stroke="#22332A" stroke-width="4" stroke-linecap="round"/><path d="M330 160Q320 220 300 245" stroke="#22332A" stroke-width="2" fill="none"/><ellipse cx="290" cy="255" rx="34" ry="16" fill="#E07A2F"/><path d="M322 255L346 240V270Z" fill="#E07A2F"/><circle cx="276" cy="251" r="3" fill="#22332A"/></svg>
+            <div class="pie d-flex justify-content-between align-items-center gap-3">
+              <div><h2>Servicios</h2><p>Guías, salidas y alquiler de equipo.</p></div>
+              <a class="ir" href="contacto.html?motivo=reserva">Reservar →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Noticias: 1 columna en móvil, 3 desde md -->
+      <section class="bloque p-4 p-lg-5 mt-5" id="novedades" aria-labelledby="tituloNoticias">
+        <h2 class="seccion mb-4" id="tituloNoticias">Noticias y novedades</h2>
+        <div class="row g-4">
+          <div class="col-12 col-md-4">
+            <article class="noticia d-flex flex-column gap-2">
+              <div class="imagen" style="background:#DCE9EE"><i class="bi bi-water" aria-hidden="true"></i></div>
+              <p class="eyebrow mb-0">Temporada</p>
+              <h3>Llega la temporada de trucha: lo que necesitas llevar</h3>
+            </article>
+          </div>
+          <div class="col-12 col-md-4">
+            <article class="noticia d-flex flex-column gap-2">
+              <div class="imagen" style="background:#F4D9BC"><i class="bi bi-triangle" aria-hidden="true"></i></div>
+              <p class="eyebrow mb-0">Guía rápida</p>
+              <h3>Cómo montar tu tienda de campaña en 10 minutos</h3>
+            </article>
+          </div>
+          <div class="col-12 col-md-4">
+            <article class="noticia d-flex flex-column gap-2">
+              <div class="imagen" style="background:#D7E3D5"><i class="bi bi-fire" aria-hidden="true"></i></div>
+              <p class="eyebrow mb-0">Nueva salida</p>
+              <h3>Nueva salida de campamento: fin de semana junto al río</h3>
+            </article>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="pie-pagina mt-5 pt-5 pb-4">
+    <div class="container-xxl">
+      <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-4">
+          <p class="logo mb-1">Río Salvaje</p>
+          <p>Tu tienda de pesca y camping, con guías y salidas para vivir la naturaleza.</p>
+        </div>
+        <div class="col-6 col-lg-4">
+          <h2 class="text-uppercase">Contacto</h2>
+          <p>[correo] · [teléfono]<br>[dirección]</p>
+        </div>
+        <div class="col-6 col-lg-4">
+          <h2 class="text-uppercase">Horario</h2>
+          <p>[días y horas de atención]<br>Síguenos en redes sociales</p>
+        </div>
+      </div>
+      <p class="small mt-4 mb-0">© 2026 Río Salvaje · Aviso legal · Privacidad</p>
+    </div>
+  </footer>
+
+</body>
+</html>
